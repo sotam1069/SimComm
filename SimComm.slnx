@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SimComm.Client/SimComm.Client.csproj" />
+  <Project Path="SimComm.Server/SimComm.Server.csproj" />
+  <Project Path="SimComm.Shared/SimComm.Shared.csproj" />
+</Solution>
